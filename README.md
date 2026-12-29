@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0345-reverse-vowels-of-a-string](https://github.com/stackaditi/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/stackaditi/leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/stackaditi/leetcode/tree/master/1143-longest-common-subsequence) |
+| [1544-make-the-string-great](https://github.com/stackaditi/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/stackaditi/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -155,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0225-implement-stack-using-queues](https://github.com/stackaditi/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0496-next-greater-element-i](https://github.com/stackaditi/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0735-asteroid-collision](https://github.com/stackaditi/leetcode/tree/main/0735-asteroid-collision/) | Medium |
+| [1544-make-the-string-great](https://github.com/stackaditi/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
