@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/stackaditi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/stackaditi/leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/stackaditi/leetcode/tree/main/0455-assign-cookies/) | Easy |
+| [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/stackaditi/leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/stackaditi/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1544-make-the-string-great](https://github.com/stackaditi/leetcode/tree/main/1544-make-the-string-great/) | Easy |
+| [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1704-determine-if-string-halves-are-alike](https://github.com/stackaditi/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/stackaditi/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Binary Search
@@ -141,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/stackaditi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/stackaditi/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/stackaditi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/stackaditi/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/stackaditi/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
@@ -195,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/stackaditi/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/stackaditi/leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/stackaditi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1704-determine-if-string-halves-are-alike](https://github.com/stackaditi/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
