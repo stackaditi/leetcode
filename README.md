@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/stackaditi/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/stackaditi/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/stackaditi/leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,6 +146,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/stackaditi/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/stackaditi/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/stackaditi/leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/stackaditi/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 | Problem Name | Difficulty |
@@ -200,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/stackaditi/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/stackaditi/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/stackaditi/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/stackaditi/leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
